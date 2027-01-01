@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Base app defaults for Racer Expense Flow - Reimbursement Portal */
+html,
+body {
+margin: 0;
+padding: 0;
+}
